@@ -13,6 +13,12 @@
     &LEGALNOTICE;
     <overview>This is the official registry of values for the 'category' and 'type' attributes of the &lt;identity/&gt; element within the 'http://jabber.org/protocol/disco#info' namespace (see &xep0030;), as registered with the &REGISTRAR;.</overview>
     <revision>
+      <version>0.29</version>
+      <date>2025-06-2025</date>
+      <initials>jp</initials>
+      <remark>Add activitypub gateway type.</remark>
+    </revision>
+    <revision>
       <version>0.28</version>
       <date>2022-11-16</date>
       <initials>mw</initials>
@@ -432,6 +438,11 @@
   <category>
     <name>gateway</name>
     <desc>The "gateway" category consists of translators between Jabber/XMPP services and non-XMPP services.</desc>
+    <type>
+      <name>activitypub</name>
+      <desc>Gateway to ActivityPub</desc>
+      <doc>https://www.w3.org/TR/activitypub/</doc>
+    </type>
     <type>
       <name>aim</name>
       <desc>Gateway to AOL Instant Messenger</desc>
