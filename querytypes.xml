@@ -214,6 +214,10 @@
       <name>node</name>
       <desc>the pubsub node</desc>
     </key>
+    <key>
+      <name>type</name>
+      <desc>the pubsub#type of the node</desc>
+    </key>
   </keys>
 </querytype>
 
