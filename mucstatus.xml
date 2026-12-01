@@ -16,6 +16,12 @@
     &LEGALNOTICE;
     <overview>This is the official registry of Multi-User Chat Status Codes as maintained by the &REGISTRAR; and authorized by &xep0045;.</overview>
     <revision>
+      <version>0.4</version>
+      <date>2026-12-01</date>
+      <initials>Sunglocto</initials>
+      <remark>Added code 333 from version 1.30 of XEP-0045.</remark>
+    </revision>
+    <revision>
       <version>0.3</version>
       <date>2006-11-30</date>
       <initials>psa</initials>
@@ -151,5 +157,13 @@
     <context>Removal from room</context>
     <purpose>Inform user that he or she is being removed from the room 
       because of a system shutdown</purpose>
+  </statuscode>
+  <statuscode>
+    <number>333</number>
+    <stanza>presence</stanza>
+    <context>Removal from room</context>
+    <purpose>Inform user that he or she is being removed from the room 
+      because of an error reply (for example
+      when an s2s link fails between the MUC and the removed users server)</purpose>
   </statuscode>
 </registry>
